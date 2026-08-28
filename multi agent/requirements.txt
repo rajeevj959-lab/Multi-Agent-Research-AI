@@ -1,0 +1,21 @@
+# LangChain core
+langchain
+langchain-core
+langchain-community
+
+# Groq integration
+langchain-groq
+
+# Tavily search
+langchain-tavily
+tavily-python
+
+# Web scraping
+beautifulsoup4
+requests
+
+# Environment variables
+python-dotenv
+
+# Optional: useful for structured data / validation
+pydantic
